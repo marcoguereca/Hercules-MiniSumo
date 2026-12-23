@@ -1,0 +1,14 @@
+Assembly_Mark11.SLDASM
+Base_Inferior_Mark11.SLDPRT
+Base_Motores_Mark11.SLDPRT
+Bateria_Mark11.SLDPRT
+Cuchilla maquinaMark11.SLDPRT
+Cuña_Mark11.SLDPRT
+DC_CoreMotor_Jsumo_Mark11.SLDPRT
+Llanta_D30-21.6_Mark11.SLDPRT
+MG90S_Mark8.5.SLDPRT
+Navaja_Mark11.SLDPRT
+Sensor_JS40F_Mark11.SLDPRT
+Sensor_ML1_Mark11.SLDPRT
+Sujetador_Sensores_Mark11.SLDPRT
+Tornillo_M3_12mmMark11.SLDPRT
